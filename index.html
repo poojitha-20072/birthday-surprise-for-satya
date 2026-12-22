@@ -91,6 +91,22 @@ button:hover {
   box-shadow: 0 5px 20px #0000000a;
 }
 
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+  max-width: 850px;
+  margin: 30px auto;
+}
+
+.gallery img {
+  width: 100%;
+  height: 280px;
+  object-fit: cover;
+  border-radius: 16px;
+  box-shadow: 0 5px 15px #00000015;
+}
+
 .letter {
   background: #fff;
   padding: 30px 22px;
@@ -99,112 +115,96 @@ button:hover {
   max-width: 600px;
   margin: auto;
   text-align: left;
-  line-height: 2;
-  box-shadow: 0 8px 25px #0000000a;
-}
-
-.gallery {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 12px;
-  max-width: 650px;
-  margin: 25px auto;
-}
-
-.photo {
-  width: 140px;
-  height: 160px;
-  background: #f4dce2;
-  border: 7px solid white;
-  box-shadow: 0 3px 12px #00000018;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  font-size: 35px;
-  border-radius: 5px;
-}
-
-.final {
-  background: linear-gradient(145deg,#f8e2e9,#fff4e9);
-}
-
-footer {
-  padding: 25px;
-  background: #f5e1e5;
-  font-size: 14px;
+  line-height: 1.9;
+  font-size: 17px;
 }
 
 .hidden {
   display: none;
 }
 
-#surprise {
-  scroll-margin-top: 20px;
+.final {
+  background: linear-gradient(145deg,#fce4ec,#fff8f0);
 }
 
+footer {
+  padding: 25px;
+  color: #a34e69;
+  background: #fff1f3;
+}
+
+@media(max-width: 500px) {
+  h1 { font-size: 32px; }
+  h2 { font-size: 24px; }
+  .gallery img { height: 240px; }
+}
 </style>
 </head>
 
 <body>
 
 <section class="hero">
-  <div class="heart">❤️</div>
-  <p>A little surprise made with love...</p>
-  <h1>For Satya</h1>
-  <p>Some people make life beautiful just by being in it.</p>
-  <p>And you are one of those people.</p>
-
-  <button onclick="openGift()">
-    Open Your Surprise 🎁
-  </button>
+  <div class="heart">💗</div>
+  <p>A Little Surprise Made With Love</p>
+  <h1>Happy Birthday, Satya!</h1>
+  <p>
+    Some people enter our lives unexpectedly
+    and make our journey more beautiful.
+    You are one of those people.
+  </p>
+  <button onclick="openGift()">Open Your Surprise 🎁</button>
 </section>
 
 <div id="surprise" class="hidden">
 
 <section class="journey">
-  <h2>Our Beautiful Beginning 🌷</h2>
-  <p>
-    Remember our BTech days?
-    A simple classroom, a bench and an unexpected friendship.
-  </p>
+  <h2>Our Little Story 🌷</h2>
 
   <div class="memory">
-    <h3>One Bench, A Beautiful Beginning</h3>
     <p>
-      I was sitting alone, not knowing that some
-      wonderful people would soon become such an
-      important part of my life.
+      I still remember those college days.
+      When I was sitting alone, I never expected
+      that a simple conversation would lead to
+      such a beautiful friendship.
     </p>
   </div>
 
   <div class="memory">
-    <h3>Distance Couldn't Change Everything</h3>
     <p>
-      Even when I changed my branch, the bond and
-      affection you showed me remained special.
+      Even when I moved to another branch,
+      your friendship remained special to me.
+      Distance in classrooms never changed
+      the value of our bond.
+    </p>
+  </div>
+
+  <div class="memory">
+    <p>
+      You understand me without making me
+      explain everything. That means more
+      than words can express.
     </p>
   </div>
 </section>
 
 <section>
-  <h2>Our Little Memories 📸</h2>
-  <p>Every picture holds a beautiful memory.</p>
+  <h2>Our Beautiful Memories 📸</h2>
+  <p>A few moments that I will always cherish.</p>
 
   <div class="gallery">
-    <div class="photo">📷</div>
-    <div class="photo">💕</div>
-    <div class="photo">🌸</div>
+    <img src="memory1.jpg" alt="Our memory 1" loading="lazy">
+    <img src="memory2.jpg" alt="Our memory 2" loading="lazy">
+    <img src="memory3.jpg" alt="Our memory 3" loading="lazy">
+    <img src="memory4.jpg" alt="Our memory 4" loading="lazy">
+    <img src="memory5.jpg" alt="Our memory 5" loading="lazy">
   </div>
-
-  <p>Our memories deserve a special place.</p>
 </section>
 
 <section class="journey">
-  <h2>Why You Are So Special ❤️</h2>
+  <h2>What Makes You Special 💕</h2>
 
   <div class="memory">
-    <p>You understand me even when I don't explain everything.</p>
+    <p>Your kindness and the way you understand me.</p>
   </div>
 
   <div class="memory">
@@ -216,7 +216,7 @@ footer {
   </div>
 
   <div class="memory">
-    <p>Your friendship is one of the most beautiful gifts life has given me.</p>
+    <p>Your friendship is one of the beautiful gifts life has given me.</p>
   </div>
 </section>
 
@@ -251,15 +251,15 @@ footer {
 
     <br><br>
 
-    Thank you for never making me feel like I am
-    alone. Thank you for treating me with so much
-    affection and for being there without expecting
-    anything in return.
+    Thank you for never making me feel ignored.
+    Thank you for treating me with so much affection
+    and for being there without expecting anything
+    in return.
 
     <br><br>
 
     I may not express it every day, but please
-    know that your friendship means the world to me.
+    know that your friendship means so much to me.
 
     <br><br>
 
@@ -290,9 +290,7 @@ footer {
     the lives of others.
   </p>
 
-  <p>
-    Thank you for being YOU.
-  </p>
+  <p>Thank you for being YOU.</p>
 
   <h1>Stay Happy Always! 💗</h1>
 
@@ -309,7 +307,7 @@ footer {
 function openGift() {
   const surprise = document.getElementById("surprise");
   surprise.classList.remove("hidden");
-  surprise.scrollIntoView({behavior:"smooth"});
+  surprise.scrollIntoView({ behavior: "smooth" });
 }
 </script>
 
